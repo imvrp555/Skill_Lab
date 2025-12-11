@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3 id="item1" style="padding: 5px;">Item1</h3>
+    <h3 id="item2" style="padding: 5px;">Item2</h3>
+    <h3 id="item3" style="padding: 5px;">Item3</h3>
+    
+    <button id="highlightBtn" style="margin-top: 10px;">Highlight Items</button>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script>
+      $(document).ready(function(){
+        $('#highlightBtn').click(function(){
+            $('#item1').css("background", 'yellow');
+            $('#item2').css("background", 'pink');
+            $('#item3').css("background", 'green');
+            $('body').css("background", 'lightblue');
+        });
+      });
+    </script>
+</body>
+</html>

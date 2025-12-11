@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO APP</title>
+</head>
+<body>
+    <h2>TODO APP</h2>
+
+    <input id="task" placeholder="Enter text">
+    <button onclick="addTask()">Add</button>
+
+    <ul id="list"></ul>
+
+    <script>
+        function addTask() {
+            let text = document.getElementById("task").value;
+
+            if (text === "") return;
+
+            let li = document.createElement("li");
+            li.innerHTML = text;
+
+            document.getElementById("list").appendChild(li);
+            document.getElementById("task").value = "";
+        }
+    </script>
+</body>
+</html>

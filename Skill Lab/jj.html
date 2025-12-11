@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="msg"></p>
+    <script>
+        let age = prompt("enter your age");
+
+        if (age >=18){
+            document.getElementById("msg").innerText = "you are major";
+        }
+        else{
+            document.getElementById("msg").innerHTML = "you are minor";
+            
+        }
+    </script>
+</body>
+</html>
